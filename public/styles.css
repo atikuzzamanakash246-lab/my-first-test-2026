@@ -102,3 +102,32 @@ body:has(#authView) .lamp-caption{background:linear-gradient(90deg,#171b19b8,tra
  body:has(#authView) .auth-art:before{display:none}
  body:has(#authView) .lamp-stage{display:block}
 }
+
+
+/* SKY's Food neon food-sticker login artwork */
+body:has(#authView){background:#050819;color:#fff}
+body:has(#authView) #authView{
+  width:100%;max-width:none;min-height:100svh;margin:0;padding:clamp(18px,4vw,58px);
+  grid-template-columns:minmax(0,1fr) minmax(340px,480px);gap:clamp(18px,4vw,56px);
+  background-image:linear-gradient(90deg,#02061718 0%,#02061722 48%,#02061755 100%),url('/sky-food-login.webp');
+  background-position:center;background-size:cover;background-repeat:no-repeat;
+}
+body:has(#authView) .auth-art{display:none}
+body:has(#authView) .auth-panel{
+  min-height:0;padding:clamp(26px,4vw,44px);border:1px solid #31d9ff99;border-radius:26px;
+  background:linear-gradient(145deg,#061329ed,#100b2bee 70%,#240b36ed);
+  box-shadow:0 0 28px #08cfff55,0 0 65px #d923ff33,inset 0 0 25px #fff1;
+  backdrop-filter:blur(14px);
+}
+body:has(#authView) .auth-panel .eyebrow{color:#22d3ee}
+body:has(#authView) .auth-panel h2{font-size:clamp(32px,4vw,46px);background:linear-gradient(90deg,#22d3ee,#fff,#f0abfc);background-clip:text;color:transparent}
+body:has(#authView) .auth-tabs{background:#050b1dcc;border:1px solid #425276}
+body:has(#authView) .auth-tabs button.active{background:linear-gradient(100deg,#06b6d4,#a21caf);box-shadow:0 0 18px #d946ef55}
+body:has(#authView) label input{background:#050b1dcc;border-color:#51617f}
+body:has(#authView) label input:focus{border-color:#22d3ee;box-shadow:0 0 0 3px #22d3ee33}
+body:has(#authView) #authSubmit{background:linear-gradient(100deg,#06b6d4,#2563eb,#d946ef);color:#fff;box-shadow:0 8px 28px #9333ea66}
+body:has(#authView) .mobile-brand{color:#f0abfc;font-size:20px;letter-spacing:1px}
+@media(max-width:700px){
+ body:has(#authView) #authView{grid-template-columns:1fr;padding:14px;background-position:30% center}
+ body:has(#authView) .auth-panel{margin:auto;width:min(100%,480px);padding:26px 22px;background:#080d20f2}
+}
