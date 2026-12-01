@@ -131,3 +131,158 @@ body:has(#authView) .mobile-brand{color:#f0abfc;font-size:20px;letter-spacing:1p
  body:has(#authView) #authView{grid-template-columns:1fr;padding:14px;background-position:30% center}
  body:has(#authView) .auth-panel{margin:auto;width:min(100%,480px);padding:26px 22px;background:#080d20f2}
 }
+
+
+/* SKY's Food: clean 3D glass login — no photo/background artwork */
+body:has(#authView) {
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, #0b3150 0%, transparent 48%),
+    linear-gradient(145deg,#030812 0%,#071321 55%,#030711 100%);
+  color:#f4f9ff;
+}
+body:has(#authView) #authView {
+  min-height:100svh;
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:28px 16px;
+  display:grid;
+  grid-template-columns:minmax(0,460px);
+  justify-content:center;
+  align-content:center;
+  gap:0;
+  background:none;
+}
+body:has(#authView) .auth-art { display:none !important; }
+body:has(#authView) .auth-panel {
+  width:100%;
+  max-width:460px;
+  min-height:0;
+  justify-self:center;
+  padding:clamp(26px,5vw,44px);
+  border:1px solid #38bdf877;
+  border-radius:28px;
+  background:linear-gradient(145deg,rgba(18,42,66,.96),rgba(5,15,29,.98) 58%,rgba(10,27,48,.98));
+  box-shadow:
+    18px 18px 38px rgba(0,0,0,.62),
+    -8px -8px 25px rgba(48,150,211,.08),
+    inset 1px 1px 0 rgba(255,255,255,.13),
+    inset -1px -1px 0 rgba(56,189,248,.15),
+    0 0 34px rgba(14,165,233,.13);
+  backdrop-filter:blur(18px);
+  transform:perspective(1100px) rotateX(1deg);
+  animation:sky-card-in .65s cubic-bezier(.2,.8,.2,1) both;
+}
+body:has(#authView) .mobile-brand {
+  display:block;
+  margin:0 0 28px;
+  color:#38bdf8;
+  font-size:23px;
+  letter-spacing:1.5px;
+  text-shadow:0 0 18px #0ea5e966;
+}
+body:has(#authView) .auth-panel .eyebrow { color:#7dd3fc; }
+body:has(#authView) .auth-panel h2 {
+  margin:10px 0 7px;
+  color:#f5fbff;
+  font-size:clamp(30px,7vw,39px);
+  letter-spacing:-.8px;
+  text-shadow:0 3px 18px #38bdf822;
+}
+body:has(#authView) .auth-panel .muted,
+body:has(#authView) .auth-panel .form-note { color:#a9bfd2; }
+body:has(#authView) .auth-tabs {
+  margin:25px 0 22px;
+  padding:5px;
+  border:1px solid #294e6b;
+  border-radius:14px;
+  background:#050e1b;
+  box-shadow:inset 0 3px 9px #0008;
+}
+body:has(#authView) .auth-tabs button {
+  border-radius:10px;
+  padding:12px 9px;
+  color:#b6c9da;
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+body:has(#authView) .auth-tabs button.active {
+  color:#03111e;
+  background:linear-gradient(135deg,#a5e3ff,#38bdf8 60%,#0284c7);
+  box-shadow:0 5px 14px #0284c766,inset 0 1px 0 #ffffffaa;
+  transform:translateY(-1px);
+}
+body:has(#authView) label { color:#dceeff; font-weight:600; }
+body:has(#authView) label input {
+  min-height:49px;
+  padding:14px 15px;
+  color:#f5fbff;
+  background:linear-gradient(145deg,#071525,#0d2237);
+  border:1px solid #315572;
+  border-radius:12px;
+  box-shadow:inset 3px 3px 8px #0006,inset -2px -2px 7px #ffffff08;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+body:has(#authView) label input:focus {
+  border-color:#38bdf8;
+  box-shadow:inset 2px 2px 6px #0005,0 0 0 3px #38bdf822,0 0 18px #0ea5e933;
+  transform:translateY(-1px);
+}
+body:has(#authView) #authSubmit {
+  min-height:52px;
+  margin-top:10px;
+  color:#03111e;
+  font-size:16px;
+  letter-spacing:.2px;
+  border:1px solid #a5e3ff;
+  border-radius:13px;
+  background:linear-gradient(120deg,#a5e3ff 0%,#38bdf8 48%,#0284c7 100%);
+  box-shadow:0 8px 0 #064b75,0 13px 25px #0284c744,inset 0 1px 0 #ffffffcc;
+  transition:transform .18s,box-shadow .18s,filter .18s;
+}
+body:has(#authView) #authSubmit:hover {
+  filter:brightness(1.08);
+  transform:translateY(-2px);
+  box-shadow:0 10px 0 #064b75,0 17px 30px #0284c766,inset 0 1px 0 #ffffffcc;
+}
+body:has(#authView) #authSubmit:active {
+  transform:translateY(4px);
+  box-shadow:0 3px 0 #064b75,0 7px 14px #0284c744;
+}
+body:has(#authView) .auth-panel a {
+  color:#7dd3fc;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+body:has(#authView) .auth-panel a:hover { color:#d7f3ff; }
+@keyframes sky-card-in {
+  from { opacity:0; transform:perspective(1100px) rotateX(7deg) translateY(18px) scale(.98); }
+  to { opacity:1; transform:perspective(1100px) rotateX(1deg) translateY(0) scale(1); }
+}
+@media(max-width:520px) {
+  body:has(#authView) #authView { padding:16px 13px; }
+  body:has(#authView) .auth-panel { border-radius:22px; padding:25px 21px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body:has(#authView) .auth-panel { animation:none; }
+  body:has(#authView) #authSubmit,body:has(#authView) label input { transition:none; }
+}
+
+/* Match the separate staff login page to the same clean 3D style */
+body:has(.admin-wrap) {
+  background:radial-gradient(ellipse at 50% 0%,#0b3150 0%,transparent 48%),linear-gradient(145deg,#030812,#071321 55%,#030711);
+}
+body:has(.admin-wrap) .admin-card {
+  border:1px solid #38bdf877;
+  border-radius:26px;
+  background:linear-gradient(145deg,rgba(18,42,66,.97),rgba(5,15,29,.99));
+  box-shadow:18px 18px 38px #0009,-8px -8px 25px #3096d314,inset 1px 1px 0 #ffffff20,0 0 34px #0ea5e922;
+}
+body:has(.admin-wrap) .admin-card input {
+  background:linear-gradient(145deg,#071525,#0d2237);
+  border-color:#315572;
+  border-radius:12px;
+  box-shadow:inset 3px 3px 8px #0006;
+}
+body:has(.admin-wrap) .admin-card input:focus { border-color:#38bdf8;box-shadow:0 0 0 3px #38bdf822,0 0 18px #0ea5e933; }
+body:has(.admin-wrap) .admin-card .primary { color:#03111e;background:linear-gradient(120deg,#a5e3ff,#38bdf8 55%,#0284c7);box-shadow:0 8px 0 #064b75,0 13px 25px #0284c744; }
