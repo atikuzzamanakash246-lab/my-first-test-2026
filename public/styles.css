@@ -109,7 +109,7 @@ body:has(#authView){background:#050819;color:#fff}
 body:has(#authView) #authView{
   width:100%;max-width:none;min-height:100svh;margin:0;padding:clamp(18px,4vw,58px);
   grid-template-columns:minmax(0,1fr) minmax(340px,480px);gap:clamp(18px,4vw,56px);
-  background-image:linear-gradient(90deg,#02061718 0%,#02061722 48%,#02061755 100%),url('/sky-food-login.webp');
+  background-image:linear-gradient(90deg,#02061718 0%,#02061722 48%,#02061755 100%),url('/Neon%20%C3%84k%C3%A2sH%20Food%20Login%20Experience.png');
   background-position:center;background-size:cover;background-repeat:no-repeat;
 }
 body:has(#authView) .auth-art{display:none}
